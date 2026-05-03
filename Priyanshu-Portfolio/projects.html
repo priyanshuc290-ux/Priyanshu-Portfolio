@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPortfolio | Projects</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="projects.css">
+</head>
+
+<body>
+  <div class="glow-orb glow-cyan"></div>
+  <div class="glow-orb glow-purple"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-icon">&lt;/&gt;</div>
+        <span class="logo-text">DevPortfolio</span>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="projects-hero">
+      <div class="container">
+        <h1 class="section-title">My Projects</h1>
+        <div class="section-sub">A collection of projects showcasing my skills and experience across different technologies</div>
+        <div class="filter-bar">
+          <span class="filter-label">Filter:</span>
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="backend">Backend</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          </div>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <div class="project-card" data-category="fullstack">
+            <div class="card-img">
+              <img src="https://www.zweb123.com/wp-content/uploads/2024/10/eCommerce-Website-by-Z-Web-Solutions.jpg" alt="E-Commerce Platform">
+              <span class="category-badge">Full Stack</span>
+            </div>
+            
+            <div class="card-content">
+              <div class="project-title">E-Commerce Platform</div>
+              <div class="project-desc">Full-stack online shopping experience with payment integration</div>
+              <div class="tech-stack">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Stripe</span>
+              </div>
+              <div class="card-buttons">
+                <button class="btn-demo">Live Demo <i class="fas fa-external-link-alt"></i></button>
+                <button class="btn-github"><i class="fab fa-github"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="fullstack">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?w=500&h=300&fit=crop" alt="Task Management App">
+              <span class="category-badge">Full Stack</span>
+            </div>
+            <div class="card-content">
+              <div class="project-title">Task Management App</div>
+              <div class="project-desc">Collaborative project management tool with real-time updates</div>
+              <div class="tech-stack">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">Firebase</span>
+                <span class="tech-pill">Tailwind</span>
+              </div>
+              <div class="card-buttons">
+                <button class="btn-demo">Live Demo <i class="fas fa-external-link-alt"></i></button>
+                <button class="btn-github"><i class="fab fa-github"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="frontend">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1545235617-7a424c1a60cc?w=500&h=300&fit=crop" alt="Portfolio Website">
+              <span class="category-badge">Frontend</span>
+            </div>
+            <div class="card-content">
+              <div class="project-title">Portfolio Website</div>
+              <div class="project-desc">Modern, responsive portfolio with smooth animations</div>
+              <div class="tech-stack">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">Motion</span>
+                <span class="tech-pill">CSS</span>
+              </div>
+              <div class="card-buttons">
+                <button class="btn-demo">Live Demo <i class="fas fa-external-link-alt"></i></button>
+                <button class="btn-github"><i class="fab fa-github"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="backend">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&h=300&fit=crop" alt="REST API Backend">
+              <span class="category-badge">Backend</span>
+            </div>
+            <div class="card-content">
+              <div class="project-title">REST API Backend</div>
+              <div class="project-desc">Scalable RESTful API with authentication and documentation</div>
+              <div class="tech-stack">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">MongoDB</span>
+              </div>
+              <div class="card-buttons">
+                <button class="btn-demo">Live Demo <i class="fas fa-external-link-alt"></i></button>
+                <button class="btn-github"><i class="fab fa-github"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="frontend">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=500&h=300&fit=crop" alt="UI Component Library">
+              <span class="category-badge">Frontend</span>
+            </div>
+            <div class="card-content">
+              <div class="project-title">UI Component Library</div>
+              <div class="project-desc">Reusable component library with Storybook integration</div>
+              <div class="tech-stack">
+                <span class="tech-pill">React</span>
+                <span class="tech-pill">Storybook</span>
+                <span class="tech-pill">Styled Components</span>
+              </div>
+              <div class="card-buttons">
+                <button class="btn-demo">Live Demo <i class="fas fa-external-link-alt"></i></button>
+                <button class="btn-github"><i class="fab fa-github"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="project-card" data-category="backend">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&h=300&fit=crop" alt="GraphQL API">
+              <span class="category-badge">Backend</span>
+            </div>
+            <div class="card-content">
+              <div class="project-title">GraphQL API</div>
+              <div class="project-desc">High-performance GraphQL gateway with subscriptions</div>
+              <div class="tech-stack">
+                <span class="tech-pill">Apollo Server</span>
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">PostgreSQL</span>
+              </div>
+              <div class="card-buttons">
+                <button class="btn-demo">Live Demo <i class="fas fa-external-link-alt"></i></button>
+                <button class="btn-github"><i class="fab fa-github"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-distinct">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">&lt;/&gt;</div>
+            <span>DevPortfolio</span>
+          </div>
+          <div class="footer-text">Building exceptional digital experiences with modern web technologies.</div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Connect</h4>
+          <div class="social-icons">
+            <a href="#" class="social-icon-box"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-icon-box"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon-box"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon-box"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const navbar = document.getElementById('navbar');
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    
+    window.addEventListener('scroll', () => {
+      window.scrollY > 20 ? navbar.classList.add('scrolled') : navbar.classList.remove('scrolled');
+    });
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+      });
+    }
+    
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
